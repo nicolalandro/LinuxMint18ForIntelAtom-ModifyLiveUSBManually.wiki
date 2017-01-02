@@ -5,3 +5,4 @@
   ** /boot
   ** /lib/modules
 # Modificare vmlinuz
+ * * 

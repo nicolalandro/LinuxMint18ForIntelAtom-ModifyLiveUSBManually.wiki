@@ -24,6 +24,6 @@
 
 [link2] (http://unix.stackexchange.com/questions/80305/mounting-a-squashfs-filesystem-in-read-write)
 
-`unsquashfs filesystem.squashfs`
-`mv filesystem.squashfs /path/to/backup/`
+`unsquashfs filesystem.squashfs
+mv filesystem.squashfs /path/to/backup/`
 

@@ -28,3 +28,5 @@
 
 `mv filesystem.squashfs /path/to/backup/`
 
+`mksquashfs squashfs-root filesystem.squashfs -b 1024k -comp xz -Xbcj x86 -e boot`
+

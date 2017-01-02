@@ -4,4 +4,4 @@ In questa wiki spiegherò i passi da eseguire man mano che li faccio. Mi scuso p
 # Serie di Passi
 * Installare con UNetBootIn [linux mint 18] (https://www.linuxmint.com/release.php?id=27) versione a 32 bit
 * Efi Boot
-* Change Kernel 
+* [Change Kernel](https://github.com/nicolalandro/LinuxMint18-ModifyLiveUSBManuallyForIntelAtom/wiki/Change-Kernel) 

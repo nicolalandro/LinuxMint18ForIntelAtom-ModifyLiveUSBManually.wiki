@@ -4,6 +4,7 @@
 * copiarsi da qualche parte le cartelle
   * /boot
   * /lib/modules
+
 # Modificare vmlinuz
 * sulla live usb fare una copia della cartella casper
 * `cp your_kernel /casper/vmlinuz`

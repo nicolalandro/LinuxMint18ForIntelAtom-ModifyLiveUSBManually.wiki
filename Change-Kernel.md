@@ -24,9 +24,9 @@
 
 [link2] (http://unix.stackexchange.com/questions/80305/mounting-a-squashfs-filesystem-in-read-write)
 
-`unsquashfs filesystem.squashfs`
+* `unsquashfs filesystem.squashfs`
 
 * copiare /lib/modules/nome_del_kernel scariacta al punto 1 nella cartella root-squash/lib/modules
 
-`mksquashfs squashfs-root filesystem.squashfs -b 1024k -comp xz -Xbcj x86 -e boot`
+* `mksquashfs squashfs-root filesystem.squashfs -b 1024k -comp xz -Xbcj x86 -e boot`
 

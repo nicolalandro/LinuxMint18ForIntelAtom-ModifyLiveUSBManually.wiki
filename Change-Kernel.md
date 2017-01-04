@@ -26,7 +26,7 @@
 
 `unsquashfs filesystem.squashfs`
 
-`mv filesystem.squashfs /path/to/backup/`
+* copiare /lib/modules/nome_del_kernel scariacta al punto 1 nella cartella root-squash/lib/modules
 
 `mksquashfs squashfs-root filesystem.squashfs -b 1024k -comp xz -Xbcj x86 -e boot`
 
